@@ -23,13 +23,13 @@ const HeroSection = () => {
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <Button size="lg" variant="outline" className="text-base px-8 py-6 font-sans border-primary hover:bg-[#E28D9B]" asChild>
+          <Button size="lg" variant="outline" className="text-base px-8 py-6 font-sans border-primary hover:bg-primary/90 hover:text-primary-foreground" asChild>
             <a href="#lead-form">
               <Calendar className="mr-2 h-5 w-5" />
               Book Free Consultation
             </a>
           </Button>
-          <Button size="lg" variant="outline" className="text-base px-8 py-6 font-sans border-primary hover:bg-[#E28D9B]" asChild>
+          <Button size="lg" variant="outline" className="text-base px-8 py-6 font-sans border-primary hover:bg-primary/90 hover:text-primary-foreground" asChild>
             <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
               <MessageCircle className="mr-2 h-5 w-5" />
               WhatsApp Us

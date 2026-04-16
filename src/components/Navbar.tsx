@@ -16,7 +16,7 @@ const Navbar = () => {
         </div>
 
         <div className="flex items-center gap-4">
-          <Button variant="default" className="hidden sm:inline-flex bg-primary hover:bg-[#E28D9B] text-white" asChild>
+          <Button variant="default" className="hidden sm:inline-flex bg-primary hover:bg-primary/90 text-primary-foreground" asChild>
             <a href="#lead-form">Book Consultation</a>
           </Button>
         </div>
