@@ -1,3 +1,4 @@
+import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import BeforeAfterSection from "@/components/BeforeAfterSection";
 import BenefitsSection from "@/components/BenefitsSection";
@@ -10,6 +11,7 @@ import StickyCTA from "@/components/StickyCTA";
 
 const Index = () => (
   <>
+    <Navbar />
     <HeroSection />
     <BeforeAfterSection />
     <BenefitsSection />

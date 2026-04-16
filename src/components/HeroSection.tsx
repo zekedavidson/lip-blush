@@ -19,17 +19,17 @@ const HeroSection = () => {
         </h1>
         <p className="font-sans text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed">
           Enhance your natural beauty with our signature Korean lip tint technique.
-          Semi-permanent, painless, and perfectly natural-looking results.
+          Semi-permanent, painless, and perfectly natural looking results.
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center">
-          <Button size="lg" className="text-base px-8 py-6 font-sans" asChild>
+          <Button size="lg" variant="outline" className="text-base px-8 py-6 font-sans border-primary hover:bg-[#E28D9B]" asChild>
             <a href="#lead-form">
               <Calendar className="mr-2 h-5 w-5" />
               Book Free Consultation
             </a>
           </Button>
-          <Button size="lg" variant="outline" className="text-base px-8 py-6 font-sans border-primary/30 hover:bg-primary/5" asChild>
+          <Button size="lg" variant="outline" className="text-base px-8 py-6 font-sans border-primary hover:bg-[#E28D9B]" asChild>
             <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
               <MessageCircle className="mr-2 h-5 w-5" />
               WhatsApp Us

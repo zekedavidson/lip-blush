@@ -1,3 +1,3 @@
-# Welcome to your Lovable project
+# Lip Blushing Delhi
 
 TODO: Document your project here
